@@ -1,0 +1,71 @@
+.asad{
+    color: blue;
+}
+.asror{
+    background-color: rgb(10, 236, 236);
+    border-radius: 15px;
+    border: 5px solid red;
+    text-align: center;
+}
+.abu{
+    color: red;
+}
+.umar{
+    color: green;
+}
+.ibo{
+    text-align: center;
+    background-color: yellow;
+    color: green;
+}
+.one{
+    color: green;
+    background-color: yellow;
+    text-align: center;
+}
+.xus{
+    margin-left: 200px;
+    
+}
+button{
+    width: 300px;
+    height: 35px;
+    font-size: 30px;
+    background-color: rgb(73, 112, 240);
+    color: white;
+}
+.pls{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+table, th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+ td{
+    height: 30px;
+    width: 500px;
+}
+th{
+    height: 30px;
+    width: 1000px;
+
+}
+.bu{
+    color: white;
+    background-color: green;
+}
+.uni{
+    background-color: rgb(130, 130, 241);
+    color: white;
+}
+.fil{
+    color: white;
+    background-color: red;
+}
+.six{
+    color: white;
+    background-color: black;
+}
